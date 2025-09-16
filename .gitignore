@@ -6,26 +6,35 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# Always keep placeholder files
+!**/.gitkeep
+
 # TypeScript
 *.tsbuildinfo
 
 # Build artifacts
 /dist/
-/build/
+/build/*
+!/build/.gitkeep
 /out/
 /.output/
 
 # Coverage & reports
-/coverage/
-/reports/
+/coverage/*
+!/coverage/.gitkeep
+/reports/*
+!/reports/.gitkeep
 
 # Logs
-/logs/
+/logs/*
+!/logs/.gitkeep
 *.log
 
 # Runtime data
-/tmp/
-/pids/
+/tmp/*
+!/tmp/.gitkeep
+/pids/*
+!/pids/.gitkeep
 *.pid
 *.seed
 *.pid.lock
@@ -34,24 +43,34 @@ yarn-error.log*
 .env
 .env.*
 !.env.example
-/config/secrets/
+/config/secrets/*
+!/config/secrets/.gitkeep
 
 # Uploads and generated public assets
-/public/uploads/
+/public/uploads/*
+!/public/uploads/.gitkeep
 # keep static assets tracked; do not ignore /public/static/
 
 # Caches
-/.cache/
+/.cache/*
+!/.cache/.gitkeep
 /.eslintcache
-/.parcel-cache/
-/.ts-node/
+/.parcel-cache/*
+!/.parcel-cache/.gitkeep
+/.ts-node/*
+!/.ts-node/.gitkeep
 
 # Testing Artifacts
-/.nyc_output/
-/.jest-cache/
-/.jest/
-/playwright-report/
-/test-results/
+/.nyc_output/*
+!/.nyc_output/.gitkeep
+/.jest-cache/*
+!/.jest-cache/.gitkeep
+/.jest/*
+!/.jest/.gitkeep
+/playwright-report/*
+!/playwright-report/.gitkeep
+/test-results/*
+!/test-results/.gitkeep
 
 # Editors & IDEs
 /.idea/
